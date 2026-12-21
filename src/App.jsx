@@ -51,6 +51,7 @@ import { LIVE_GAUGE_PLACEHOLDERS } from './camera/liveCameraGaugeModel';
 import './VehicleConditionPage.css';
 import ConditionHistoryExport from './camera/ConditionHistoryExport';
 import { createConditionHistoryService } from './camera/conditionHistoryCsv';
+import CabinEnvironment from './environment/CabinEnvironment';
 
 const ROUTE_DEVIATION_DEFAULT_M = 100;
 const SYSTEM_HEALTH_THRESHOLDS = {
@@ -2870,6 +2871,7 @@ export function MonitoringOverviewFleet({
   onSelectBusId,
   onNavigate,
   nowMs,
+  renderCabinEnvironment,
   includeGpsDiagnosticsForTest = true,
 }) {
   // Resolve against the live fleet on every render; never substitute another bus.
@@ -2962,6 +2964,7 @@ export function MonitoringOverviewFleet({
             {displayBus && (
               <div className="overview-details-reveal grid min-w-0 gap-4" key={displayBus.id}>
                 <ActiveBusSummary bus={displayBus} onClose={closeDetails} onNavigate={onNavigate} nowMs={nowMs} />
+                {renderCabinEnvironment?.(displayBus)}
                 <VehicleConditionOverview bus={displayBus} onNavigate={onNavigate} />
               </div>
             )}
@@ -5010,7 +5013,8 @@ export function AuthorizedDashboard({ user }) {
     default: pageContent = (
       <>
         <SummaryCards counts={monitoringState} busesLoading={busesStatus !== 'ready'} onNavigate={setActivePage} />
-        <MonitoringOverviewFleet buses={busesWithGps} trips={trips} selectedBusId={selectedBusId} onSelectBusId={setSelectedBusId} onNavigate={setActivePage} nowMs={gpsNowMs} />
+        <MonitoringOverviewFleet buses={busesWithGps} trips={trips} selectedBusId={selectedBusId} onSelectBusId={setSelectedBusId} onNavigate={setActivePage} nowMs={gpsNowMs}
+          renderCabinEnvironment={(bus) => <CabinEnvironment key={bus.id} busId={bus.id} />} />
         <ActiveAlertsPanel buses={telemetryBuses} activeAlerts={activeAlerts} onAcknowledge={(alert) => updateAlert(alert.id, { workflowStatus: 'Acknowledged', acknowledgedBy: user.email || 'Administrator', acknowledgedAt: Date.now() })} onNavigate={setActivePage} />
       </>
     );

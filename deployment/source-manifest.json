@@ -1,91 +1,91 @@
 {
   "schema": "centrabus-dashboard-source-v1",
-  "digest": "1914bbd8656162800e8e92b233c531f704ad1b58b10e343555ba75b02478f9dd",
+  "digest": "cf47e45792fb0d8a0b9624af0e1c5ac15e5423f229d15631e90bf4f83c7662f5",
   "files": [
     {
       "path": ".env.example",
-      "bytes": 538,
-      "sha256": "104a1b1dc2612253ae9624848b6596b5b37d7fbc3420d394627d5de3d1290076"
+      "bytes": 549,
+      "sha256": "3ad0564810a56a9d13503efd9390ef8cc93cb5bf24f357afe399daa65e6ccc62"
     },
     {
       "path": ".githooks/pre-push",
-      "bytes": 355,
-      "sha256": "5ab328e23bb3bbeb38faf28f9f747cd24fe53d9802f6420265ab924badd451b1"
+      "bytes": 364,
+      "sha256": "e6147de7e364fa755987c0b6f58d374c66cef473634c09ad6e0441a7b8d085d3"
     },
     {
       "path": ".gitignore",
-      "bytes": 1195,
-      "sha256": "01ef689bf64f6dce0e4966d5c0132eca191198cdd35e566450d3ce01a42e7e03"
+      "bytes": 1284,
+      "sha256": "9fa11c4025841b69c4079bf6f7192d2634510a52808961942136a64bb85617d6"
     },
     {
       "path": ".vercelignore",
-      "bytes": 280,
-      "sha256": "8005a6ab01c48b1d648d499fa66a4911f03962775cf7f61b32bf489583bfc803"
+      "bytes": 301,
+      "sha256": "17cf6d4bfba8fd7bb407a83e22d05f8375a257e39e1db7123e88448288c78a38"
     },
     {
       "path": "AGENTS.md",
-      "bytes": 892,
-      "sha256": "717263de9157770c9a19191d4ca07764ac0cada185417d648203d6b6eaf3a424"
+      "bytes": 906,
+      "sha256": "a3be1af8425796e83cbdb8425cb8d2f4784d22125721fc9ebcf1e8670ac1406f"
     },
     {
       "path": "BRAND_LOCK.md",
-      "bytes": 493,
-      "sha256": "d10197b1d9fbb046ec5cabd5b09ddb6183e7cfe43407241836ea50cc138b2095"
+      "bytes": 513,
+      "sha256": "1ab630f7642c08f9b576e844f0af5de4064e50ba3e1ce2a0a4c490a71f8da223"
     },
     {
       "path": "cameraFrameProxy.mjs",
-      "bytes": 1136,
-      "sha256": "246cf944ec32550a275cc5ea7cd7171211a56a32becd29b092c6054f577e4916"
+      "bytes": 1158,
+      "sha256": "a723ac5271b3bc573b6af788f3322acc8be9202728a49d762689f794e5237372"
     },
     {
       "path": "cameraFrameProxy.test.mjs",
-      "bytes": 2620,
-      "sha256": "70bc9d18af68d41f278abc0742c8a56e69f5360a6f2c89b6de3b1111d7bf1c03"
+      "bytes": 2654,
+      "sha256": "22d0e34f8a3239ae27edb727630c5f200684a522020df794f1695ac4806c4109"
     },
     {
       "path": "deployment/condition-history-export.md",
-      "bytes": 1115,
-      "sha256": "38b7c6a31c0e10705055d72d54dc48ec39f593a78e4ba8c50f6ef17b75602621"
+      "bytes": 1139,
+      "sha256": "75354d33ed96383380a1cdec42cc6ee0abe47f577c99d4152c827d71ff0b5bf9"
     },
     {
       "path": "deployment/launch-profile.json",
-      "bytes": 841,
-      "sha256": "b4ab15cad79bef86dfdc494c79b661d899b1aec84e8d0753e87e97d8af9d8569"
+      "bytes": 863,
+      "sha256": "f9f64492eaaf4f8cb786782bf16119914748a7e04465d9aa7a8a2042a1d7c033"
     },
     {
       "path": "index.html",
-      "bytes": 759,
-      "sha256": "1c5c012e017fdc42e0b4a3433f301e2e093841e0f2a12825ac53615fd4886513"
+      "bytes": 778,
+      "sha256": "5c1080487972a94941ecbd265107a543cd301dfd70eb941b8c636fd5e2029a32"
     },
     {
       "path": "LAUNCHING.md",
-      "bytes": 6670,
-      "sha256": "fe33229eeb3b95389213dbc018e2400c47e8feee31966e41d7d9b9691519b87f"
+      "bytes": 6785,
+      "sha256": "dcf667902e8a097f2a5f85c0f6f933540312ec947454e85793d0c142e57fdb05"
     },
     {
       "path": "localCameraCapture.mjs",
-      "bytes": 5171,
-      "sha256": "48ce9dc9f3f20619e414c6e03794c2311af8b647c37392ef2a1cbed9d1fca7ff"
+      "bytes": 5256,
+      "sha256": "3d7233b16768be50b89f1f0d32659a8a97ad5449be32b3752a266edcde85243c"
     },
     {
       "path": "localCameraCapture.test.mjs",
-      "bytes": 4468,
-      "sha256": "76baefdf381616ac74ebd9223323010dcab3c83d7ebae28ba777e3d7844d4113"
+      "bytes": 4532,
+      "sha256": "7ede91f9006961f8b9dd90d6b31f1db4c79fab42140e7f1585ff37d617879efc"
     },
     {
       "path": "package-lock.json",
-      "bytes": 684898,
-      "sha256": "659b9794f303d790d2b8c722175479a55a378ec8376523e567e46fe7c63af721"
+      "bytes": 703154,
+      "sha256": "fed154f0cc2239ba698f71b1e7f1d5779736e16042f72d61a67a16a30297f64b"
     },
     {
       "path": "package.json",
-      "bytes": 1441,
-      "sha256": "9fe9d103e593f97e214848ce785011253ab2a87e528b7874ea89bb4f6ed28845"
+      "bytes": 1498,
+      "sha256": "6d505be193d04e847f655105f98a5891137c0bc6adc49d520eb47e535a50e3ee"
     },
     {
       "path": "postcss.config.cjs",
-      "bytes": 83,
-      "sha256": "fa650b380adfabb151a0b352f7135e107e6352345f899060f1c5c231228f94bf"
+      "bytes": 89,
+      "sha256": "b78f5d0a0a449ecf58b6b6252e26cd2216c7aa41235e2d6d01a26b9a065cd439"
     },
     {
       "path": "public/centrabus-app-icon.png",
@@ -124,8 +124,8 @@
     },
     {
       "path": "public/index.html",
-      "bytes": 1765,
-      "sha256": "d388564ea2d960a79f17637eb9ebd1a45c0a9355eaa342d459c9473c4a0e098f"
+      "bytes": 1808,
+      "sha256": "065ecf0bcc9be729a21403cf3059c9d45a3149515a27a878ccd9b727ead01b7e"
     },
     {
       "path": "public/logo192.png",
@@ -139,128 +139,128 @@
     },
     {
       "path": "public/manifest.json",
-      "bytes": 503,
-      "sha256": "a257c478b79aa384eb64592020eba3af7e39eb3027a83c9dfb6af4f5021963eb"
+      "bytes": 528,
+      "sha256": "04b605e151e0cf8bca1f25acbb3b7873a6b983d054047d49229b3c34e9c453f0"
     },
     {
       "path": "public/robots.txt",
-      "bytes": 67,
-      "sha256": "90d24bc3bf698ac1e173739502298ccca72adf1f564fab05f484b8c48d1cadd2"
+      "bytes": 70,
+      "sha256": "e5ab0d231eeb01b4a982d1c79a6729cac9797ad15a69247e4f28ba6afc149b4c"
     },
     {
       "path": "README.md",
-      "bytes": 4264,
-      "sha256": "cddcd1feeefce53f31203cb572d07aa4c5a69c54e4d04b16e51da42b183f9ad0"
+      "bytes": 4350,
+      "sha256": "fe5d17a592fe101a69923563633d90b0e99d4c8a45f360fcb29085a7da73a9d5"
     },
     {
       "path": "remoteWifiProxy.mjs",
-      "bytes": 1702,
-      "sha256": "617305b7a6a26757fb67bd90ac4d1c3dbd67c80c8db2d50cda9ef19fe89961c6"
+      "bytes": 1724,
+      "sha256": "7163ab2f192e0c0a7f51dcd51d1cd38a3fd4258e27c02e18dce7e27303d06d7a"
     },
     {
       "path": "remoteWifiProxy.test.mjs",
-      "bytes": 2392,
-      "sha256": "439cb32ad647dc5f0dc8baf184e2714af1c9956ed4242dc5021a3aa0e4e23671"
+      "bytes": 2422,
+      "sha256": "65acf8a78eed69cc4ffc2cb90a7dc269129704da067db105f0542a4c38ffc782"
     },
     {
       "path": "scripts/check-deployment-config.cjs",
-      "bytes": 3635,
-      "sha256": "be98cdf505cd4a9728f2a3d67cc3b3e07a6be0954923542af0ee172ecc3c0503"
+      "bytes": 3696,
+      "sha256": "2afec7ac62128fa3f6e71cde71c0c4817dd1a8b380be2ee5dd5ecddfd9b50a13"
     },
     {
       "path": "scripts/check-deployment-config.test.cjs",
-      "bytes": 3841,
-      "sha256": "d32b196632a117eadc870a7c9194d4863a569f553e345fa089138de2b27f8be8"
+      "bytes": 3900,
+      "sha256": "e56683e56e9b2bed04c3df6729ab93cec0834b3bafc4f608621e2fd346986168"
     },
     {
       "path": "scripts/check-release.cjs",
-      "bytes": 502,
-      "sha256": "b2d9cc67039cf49453427f022a920ea9e6b704017119ba72ef6842c41ed0abba"
+      "bytes": 512,
+      "sha256": "fab2c98265d04cb8c7d28a5c68e3b09422cb457a9ab47955bfe1d100b21c6aae"
     },
     {
       "path": "scripts/cloud-camera.test.cjs",
-      "bytes": 890,
-      "sha256": "7495d687c06f6f5f0b1eab8bea61975ec7d233b09d4bf03753847d406d94c1a2"
+      "bytes": 901,
+      "sha256": "c2b19150e380a1ed29eac40099880061bcbba0d042ae9c580563ed0b540c0f1c"
     },
     {
       "path": "scripts/hosted-release.test.cjs",
-      "bytes": 1685,
-      "sha256": "710a91028ab4d4c38a13f6e0032695df00e44a346672d559709adc0648211816"
+      "bytes": 1706,
+      "sha256": "41b6d2239e087d8f6d738e43f961b0a91f2a502022e62d6cb3d7fcf4d41c30b5"
     },
     {
       "path": "scripts/pre-push.cjs",
-      "bytes": 2065,
-      "sha256": "e4baa4d1f7d33a21d3094b9783102841082790d7f05eb4519d150b25eead0b8a"
+      "bytes": 2091,
+      "sha256": "3b2053285813e6683ce9e2f62c001cfbb2bc0ccf8b1696be6f7054c45aaa11d9"
     },
     {
       "path": "scripts/pre-push.test.cjs",
-      "bytes": 3417,
-      "sha256": "420bbbb1bdb475fe5b0817e05dce7221ab22f18bbbf08141d43664601bb970a8"
+      "bytes": 3467,
+      "sha256": "3a02eead739f4f069fc69eb0f7f088affc3394e92780051efaf39e584d782977"
     },
     {
       "path": "scripts/ready-launch.cjs",
-      "bytes": 3689,
-      "sha256": "5b5a5c7affc8c0c8c91d50b79874c0d122c346b00748d93c520b70b73069ede4"
+      "bytes": 3737,
+      "sha256": "1d56b6acec12348fab0facd96ad20205763941a853274c8b1d01d18dbb1b2aae"
     },
     {
       "path": "scripts/release-files.cjs",
-      "bytes": 6986,
-      "sha256": "eb165e0fa5239ad94fcad4f7ce4d722e765f46f34ad9eb2d5d138b8da93fb6c9"
+      "bytes": 7084,
+      "sha256": "2a8c3a958299a697d8f247cd071c9108169d702c4f47a9d4cf66cb5d0bb09acf"
     },
     {
       "path": "scripts/release-files.test.cjs",
-      "bytes": 3593,
-      "sha256": "ec9bc0b6d79e806b898038405dc0fc73bd21d80e0e65437660865080017ef066"
+      "bytes": 3644,
+      "sha256": "19ad102dbefe53f7c7dfb035bebab6408e35ab0f82858bd75109e13403c3506f"
     },
     {
       "path": "src/App.jsx",
-      "bytes": 266874,
-      "sha256": "9751c36aee4d1715f20429f2687d2d7f8a50b508b604f4e03a4e2d147b81a531"
+      "bytes": 272154,
+      "sha256": "3a79583ee2629436bb1bbbe9c011fa5946e805e4564a0a22c7bee11cbc4f57eb"
     },
     {
       "path": "src/App.test.js",
-      "bytes": 164526,
-      "sha256": "8952d682889be308492e50c259ff052782247ee704944345cc81c15f0d5e53c8"
+      "bytes": 167443,
+      "sha256": "9cd7b5ab98b500e7c8d506cd02e82a498c1231d2ba3f98e68f8a625ccaa0146d"
     },
     {
       "path": "src/assetCachePolicy.js",
-      "bytes": 634,
-      "sha256": "cc33bef77b82135881d51b8ae51245ac4ae59aafc172938c76aa602e88ccd056"
+      "bytes": 649,
+      "sha256": "6762c8dec514d393d56fb0bd03c2cc9cc3772ed47e9fa49df75bc8d349db55b5"
     },
     {
       "path": "src/assetCachePolicy.test.js",
-      "bytes": 1616,
-      "sha256": "721691943965eb39f93a77ecc0140b370559104d48e8c07a0f08212e993f18ce"
+      "bytes": 1644,
+      "sha256": "c5706c0abb58ec7ad2f8b6ddf29c25b55593915b99e55a53df3bf043468941c5"
     },
     {
       "path": "src/auth/LoginPage.jsx",
-      "bytes": 14596,
-      "sha256": "a1ca587c713a3efb1cc11520c4eb9e4145bb43f01c1869cc2a9a6f2bc7ab442c"
+      "bytes": 14837,
+      "sha256": "6c6efa016fdadb9d54cbe19a0f82da9c110f557234a78f25917a3f6c9f70bfd7"
     },
     {
       "path": "src/auth/LoginPage.test.jsx",
-      "bytes": 1113,
-      "sha256": "beaaa157dc5506fd030d7e4df9224c8605759161a77d288cca5b5cffce48a12f"
+      "bytes": 1131,
+      "sha256": "3d57aa292e3782b853b22bde4cc5fd7d8e38e2ead9140cafaa2773a3116af728"
     },
     {
       "path": "src/auth/supabaseNativeAuth.js",
-      "bytes": 3855,
-      "sha256": "2859cb8b81392790f63494d44ae122058b500d814f21e6cb9d20693a99f96d74"
+      "bytes": 3977,
+      "sha256": "dd231347a379b2166a4a715971e80ce0fb41139e744b9ec36e8f5c2529e0b4d2"
     },
     {
       "path": "src/auth/supabaseNativeAuth.test.js",
-      "bytes": 7464,
-      "sha256": "7e6f6779078c46b90b999315e9803290825d0e8ecf612a2e82b9ae26293adc75"
+      "bytes": 7644,
+      "sha256": "750933bebc6ec3a4213b31e683b8435959f861a026b24b53cfdfe84230236a64"
     },
     {
       "path": "src/auth/SupabaseNativeAuthGate.jsx",
-      "bytes": 10931,
-      "sha256": "093c8c9130a11344db872f441580e1b9ab6202ad3806d8e6d545413d7c9e1ab8"
+      "bytes": 11214,
+      "sha256": "ae877b6786b1527b61dee1b3f3eb373d1507d7e69053c006039bd944708f973c"
     },
     {
       "path": "src/auth/SupabaseNativeAuthGate.test.js",
-      "bytes": 11971,
-      "sha256": "21b16f6e5a9c8e31edda7e3b3b809b76b9c90567c85b3db0bd988566846d0b88"
+      "bytes": 12255,
+      "sha256": "6c7b578bcd29a9e70857b84067be3e8d68bf0e71d374c68f630a1b2e41741891"
     },
     {
       "path": "src/AuthGate.jsx",
@@ -269,318 +269,338 @@
     },
     {
       "path": "src/camera/cameraCsvFormat.js",
-      "bytes": 2784,
-      "sha256": "4d2a65ef343abdc729ca35e6cef245ea28e8eb35e63a6b8633980326430ede8c"
+      "bytes": 2830,
+      "sha256": "90c480bbf6ef63dc660a92bf9462a760cf7c6c2d53bba3fc2e329feeceeb6c4d"
     },
     {
       "path": "src/camera/cameraCsvFormat.test.js",
-      "bytes": 3692,
-      "sha256": "99a995cbe9a64c92174629fac23cd50bc28d1eca63a92be51da72cd172a5e021"
+      "bytes": 3748,
+      "sha256": "94c142d23417fce656cb1706a2c940ddbbf9771e8e9113f156f409a9ebc3dbd5"
     },
     {
       "path": "src/camera/cameraDialGeometry.js",
-      "bytes": 1114,
-      "sha256": "defedfc49b0eacb19b33002e135160d0254616552867b13bc78e557115257310"
+      "bytes": 1137,
+      "sha256": "355fb3d58d186532a8d0345c2794d58fce438f1a49fa94a35f8fa187c790ef7c"
     },
     {
       "path": "src/camera/cameraDialGeometry.test.js",
-      "bytes": 1190,
-      "sha256": "84c4bd2f23edec184db0d1d257841a8e2047d5847741b5b04a09c68b8e67a361"
+      "bytes": 1211,
+      "sha256": "fc97d1c1631b6afe7fea3da9dc302d8d223dfbe1c0b58b575aaf060bfa24548f"
     },
     {
       "path": "src/camera/cameraEvidence.js",
-      "bytes": 9081,
-      "sha256": "836a6624f6ce189896609adfabee9d8fd26db43fce168493be3e106de2537cf3"
+      "bytes": 9225,
+      "sha256": "d5e2c9230ca4829b2105366d20e469e48cbc402f36a9411255bf69c83d03420f"
     },
     {
       "path": "src/camera/cameraEvidence.test.js",
-      "bytes": 6197,
-      "sha256": "6fcefcfd71759bb5adb9e3518ef0cbf215fdbf6a6dcaa590da28cb2cfd21540b"
+      "bytes": 6303,
+      "sha256": "17ccd4bfe84c162b486f63364344ac132526dade291d1a8e6694718d02d555f4"
     },
     {
       "path": "src/camera/CameraEvidenceCapture.test.jsx",
-      "bytes": 7682,
-      "sha256": "9a8a59db3438b46d610b8ff1ff507d8d4e8d688c88e7aee6b34d473b3d48149a"
+      "bytes": 7800,
+      "sha256": "0419519c3b73ac253370ea81be909d3aa934254338900803510c023c37bebdd7"
     },
     {
       "path": "src/camera/CameraFrameGaugePanel.jsx",
-      "bytes": 3961,
-      "sha256": "259e3b768b6c7967f373ecf80ab077e264864e8e7164dc3813f7b89ad2f262b5"
+      "bytes": 4015,
+      "sha256": "a44d004c6341af235f39746997ba5682b2369428e79a0b534658f673f051ea6b"
     },
     {
       "path": "src/camera/CameraFrameGaugePanel.test.jsx",
-      "bytes": 4567,
-      "sha256": "201e0985a7462d29701cb5669de33cb8a84d4798a47098ec8c99a9aacd8b98db"
+      "bytes": 4637,
+      "sha256": "5d16458c68b6f75759ad147b991bd3c085a293fca7098d726654f99db1426f09"
     },
     {
       "path": "src/camera/cameraFrameService.js",
-      "bytes": 10614,
-      "sha256": "a78197e0056193faca2f2b331ebab593c79db29eb99649f03d3c1dd47f9e4d9e"
+      "bytes": 10752,
+      "sha256": "2ee896d8a0427b4589674b4d3c26f0fc658e587fdea8789ad2e8de856ac3a8de"
     },
     {
       "path": "src/camera/cameraFrameService.test.js",
-      "bytes": 10425,
-      "sha256": "ba6aa10a252d93315abeb23e2370c1977bde775cbc87645c4fee35c4ced350eb"
+      "bytes": 10565,
+      "sha256": "8f33ccb77c0d5e5ffddd1fbf850abedb0d8c865ec507a81930beee2a94e56ce3"
     },
     {
       "path": "src/camera/cameraGaugeEvidence.js",
-      "bytes": 5466,
-      "sha256": "fe75d3b92ae46337809e19d6efff6c819db929886e382886a62e6e5bfb760ac5"
+      "bytes": 5558,
+      "sha256": "e7fd465745434080faf70ffcb91354e05b08f756bf9c92f8b09b85bb70ec48ea"
     },
     {
       "path": "src/camera/cameraGaugeEvidence.test.js",
-      "bytes": 6939,
-      "sha256": "7b2c0b31f81f627c3c4a988b9e6d1d8cc4c7d5d648d88f50602bd6e48ac116bd"
+      "bytes": 7048,
+      "sha256": "69b419c9b5a216fe86b69eb86d2b527837b54f07abc77f29577e3a0302135e0f"
     },
     {
       "path": "src/camera/CameraGaugePanel.jsx",
-      "bytes": 6587,
-      "sha256": "f61095637619af73fae379bf134336f670ba9c898a6fc3d80c3b64c848022a0c"
+      "bytes": 6674,
+      "sha256": "ca9678e9b65ea5d51daf9cb4574147525c07706cc8d40e15d2dac5c1e435dd9e"
     },
     {
       "path": "src/camera/CameraGaugePanel.test.jsx",
-      "bytes": 8194,
-      "sha256": "bb538babb2592cab2d321febb99a6071e7ab14452cc2f6cd228befed5f202707"
+      "bytes": 8301,
+      "sha256": "d75edfc7bb51b5503124b1aee17a59780e4379df04697134aa29ced5cd655bd5"
     },
     {
       "path": "src/camera/cameraMetrics.js",
-      "bytes": 1394,
-      "sha256": "9ccba85325582a11c1998cdb64b1f2b88ba4a06b45bafb49e11f1a2d984572fa"
+      "bytes": 1417,
+      "sha256": "c48c0e3d644d5cf9af6d070c836c5debbbbbe4db20060aaef4af43827d65c458"
     },
     {
       "path": "src/camera/cameraMetrics.test.js",
-      "bytes": 1098,
-      "sha256": "73a6a67156b25303bb44fd3beacb6517d12f0e5db0c1293f888cdf096c8f7004"
+      "bytes": 1116,
+      "sha256": "fab6fc8cddbda8cef1eefaa850e3e544034d6865f390fb2cef757dac46a954e2"
     },
     {
       "path": "src/camera/cameraReadings.js",
-      "bytes": 6796,
-      "sha256": "250f870d61d4145b0faa953a2ca2abff2d790eb05180396f4d7f1d744fe19d92"
+      "bytes": 6878,
+      "sha256": "256628886045f90f044a8269f22d4ae3b195d0d8b721703508179fb4fb38671c"
     },
     {
       "path": "src/camera/cameraReadings.test.js",
-      "bytes": 8111,
-      "sha256": "6b6406354e4854738e1ea4ee7ebd216ed3abe8c91076e8da8088af8c04751796"
+      "bytes": 8215,
+      "sha256": "899176f5fbcfa66697d7806909d03c809ad4f68d131eba5eb5a86f052e6119bc"
     },
     {
       "path": "src/camera/cameraReadingsCsv.js",
-      "bytes": 2223,
-      "sha256": "c6621f90e2089ffdd933c939cc736b54b77ca6ed9b43b4a9eace5d8e2cefc6b2"
+      "bytes": 2253,
+      "sha256": "f5c1cf37cea84da87cf40b61ad7473880a335c64d8cc9e8e8565dc3959764112"
     },
     {
       "path": "src/camera/cameraReadingsCsv.test.js",
-      "bytes": 3293,
-      "sha256": "744de437927a594ac657458cd1862a2cab9afd66ab016cfe18da06785285efcf"
+      "bytes": 3338,
+      "sha256": "b5e8f3ab54a6c01fc1df5b1302737284b10370997260733369b26012a427704c"
     },
     {
       "path": "src/camera/cameraReadingsService.js",
-      "bytes": 1732,
-      "sha256": "78f66849a045e9a2214d53426b2e84161f864b9673cd0662c49f0f0461cf954a"
+      "bytes": 1760,
+      "sha256": "43a7a9608b43b8e7b196f86d29c4616d6636a28e4035fcde0d72aaf5f4c72849"
     },
     {
       "path": "src/camera/CaptureFrameSnapshot.jsx",
-      "bytes": 2507,
-      "sha256": "74d12e064d7758a7ad6600772a356d206507d359e26e3ce4eef9a66edaf57526"
+      "bytes": 2547,
+      "sha256": "617736cff372b07c82365e4e1cd6ee03d883ecf52fe6a2118061f067f9745604"
     },
     {
       "path": "src/camera/CaptureFrameSnapshot.test.jsx",
-      "bytes": 3256,
-      "sha256": "907df22c6ca076be880d94bbe818988bce7192e500a2c8d370e104fdc782c37f"
+      "bytes": 3307,
+      "sha256": "015c4c4dc775fc058ed8d2b77734004b461da72a34bb919ccbb2ae611affaaca"
     },
     {
       "path": "src/camera/cloudTransport.test.js",
-      "bytes": 1752,
-      "sha256": "f0cd30d1e58a606497e0ee148554693223efbc1ad4016a8584225daceab8f9ae"
+      "bytes": 1779,
+      "sha256": "0bd84b23957a361d5ba4c15d009f7919b8debf5e9eaa8a4a2865d0e26a7bfc3d"
     },
     {
       "path": "src/camera/conditionHistoryCsv.js",
-      "bytes": 11131,
-      "sha256": "df1aa636a3543b1e639a53b4f6231ffb360f56f37f7b19cc89ece4bf98a8858e"
+      "bytes": 11305,
+      "sha256": "c3bbcb0e3ebe27dbb1a463d0f2340cbeab33b4b5e42a6294f15a9978dd617a0f"
     },
     {
       "path": "src/camera/conditionHistoryCsv.test.js",
-      "bytes": 9800,
-      "sha256": "aed1b6c0572d3c4bfe6348f3f3c074748df441631a261fcb1a2b5bfa5a1f0a4e"
+      "bytes": 9934,
+      "sha256": "38799165b3f333f7115e80b91aee43887af84d82f2e109209e04129117c2dfc8"
     },
     {
       "path": "src/camera/ConditionHistoryExport.jsx",
-      "bytes": 7956,
-      "sha256": "450f50a87f7644c9abf565481a9acc41d89d8c7ec9e61f5c575e52c0e5327f63"
+      "bytes": 8074,
+      "sha256": "1f9d9a67cfdb89022a07cbb4870e694aeefcbc03bf776249c21f89a40161a7ae"
     },
     {
       "path": "src/camera/ConditionHistoryExport.test.jsx",
-      "bytes": 5841,
-      "sha256": "fe51b152152b7e16c074162963ba8f91d2a9a351059964c62815042481350b30"
+      "bytes": 5926,
+      "sha256": "e8de403a25f819dec81dae4904fba279e40cc06c7b55d76e17c0f0d143936df1"
     },
     {
       "path": "src/camera/FastLivePreview.jsx",
-      "bytes": 6017,
-      "sha256": "476a05ac164517672282e07c08b2fb48bd27d221e74d2d7cdf368e4d77a29f99"
+      "bytes": 6107,
+      "sha256": "ee596092b17f1778db713f682c60c16e1d8142eaff7e9e4b88c04d322d698116"
     },
     {
       "path": "src/camera/FastLivePreview.test.jsx",
-      "bytes": 6819,
-      "sha256": "2ad91250e2f3ffd88eb2876680ac1827a2bfcd4939e5a3422e5907eb3fa092df"
+      "bytes": 6923,
+      "sha256": "82a7090c2fc197dbd8ed7210488911f4c5a1d31934dd9be44175c169b4bc9a49"
     },
     {
       "path": "src/camera/liveCameraAvailability.js",
-      "bytes": 367,
-      "sha256": "ef3c5824f5832a5d2d850c60e815c5c3d7aae6f101d9334a2d16ca60beb02cb9"
+      "bytes": 375,
+      "sha256": "0d2594ab381fec0c4d88ccb7f1cf35a3ea6dbc73b6bbfd48beb23085457acede"
     },
     {
       "path": "src/camera/liveCameraAvailability.test.js",
-      "bytes": 579,
-      "sha256": "10d8859a66f7ed1ede44ec03f4f48730164c6f3192c8cb279b641b7c01d09cae"
+      "bytes": 591,
+      "sha256": "e687f8babe5b314a821ec4b76889ebd52760a1877072791c3761c5e449364270"
     },
     {
       "path": "src/camera/liveCameraGaugeModel.js",
-      "bytes": 3282,
-      "sha256": "65093ef207b41f6f642add0c8e61d4a518e7aa5d5dd0c0b9b6570444d7c5adad"
+      "bytes": 3334,
+      "sha256": "37fa3e93a51e80365f3221dc3cb508aa37538da37833a9f53ddb53e4d4cad033"
     },
     {
       "path": "src/camera/liveCameraGaugeModel.test.js",
-      "bytes": 2667,
-      "sha256": "34865def6f945ebcaad5d9e9e2f8aeccaf95a55be0572251b6e11c8187568e2a"
+      "bytes": 2701,
+      "sha256": "c31167ad5cb2737bf61050299fa5a7b559c06cc2ddcc62d63d676f6ea97ddcd9"
     },
     {
       "path": "src/camera/LiveCameraGauges.jsx",
-      "bytes": 7414,
-      "sha256": "cd64ea9b8dc6e677ff9d8b5da58d31a47bec12e70288903f1242f414e1bd1f5e"
+      "bytes": 7499,
+      "sha256": "d049efc084d021f7c80616ea145bfe2c9465b85a7cde5dc7bed30943c2187d37"
     },
     {
       "path": "src/camera/LiveCameraGauges.test.jsx",
-      "bytes": 11800,
-      "sha256": "f20e942847802ea0b21ae11a20a1b83995d586b129ee9a9597963efe5d506fb8"
+      "bytes": 11983,
+      "sha256": "701d6cdf432ed2bcb4bdc9f04fff518a2ff452c5723281e19363a5983883d8e4"
     },
     {
       "path": "src/camera/liveCameraNavigation.test.js",
-      "bytes": 1687,
-      "sha256": "b96145b75e1a180ce2061b7db8c9cb49002dfbd332fb85446e7a5b286e5c38f6"
+      "bytes": 1718,
+      "sha256": "5576b35760f20445192fb4f4f2569fdc80642dfbc997b3130602b0e76564acf5"
     },
     {
       "path": "src/camera/liveCameraService.js",
-      "bytes": 1987,
-      "sha256": "577051fd2cafe091e111495fcdd3847db8879e8f9d50e409008de1422ea9d919"
+      "bytes": 2024,
+      "sha256": "e05ce89a278f2092a533a86d7390f11f7e578c8045b33963f04f300b914e7660"
     },
     {
       "path": "src/camera/liveCameraService.test.js",
-      "bytes": 2687,
-      "sha256": "a8813d5d122a9c59a4fcc8cb2cddc0cc9c73632092cdae015155b7e76bdb3076"
+      "bytes": 2731,
+      "sha256": "607d56965bab86264eb4cc84da08e2c01c1ed8362c8daf75d7439bbad4571bb4"
     },
     {
       "path": "src/camera/LiveCameraView.css",
-      "bytes": 11158,
-      "sha256": "692f9fe1c4055b09a6481499d71870fa49c43744ce40d15fb0218cacb631a7e6"
+      "bytes": 11237,
+      "sha256": "2d126e181d496a122954b7c6613071a794f1c11fe582a94f42962245e2895518"
     },
     {
       "path": "src/camera/LiveCameraView.jsx",
-      "bytes": 15996,
-      "sha256": "8422cc387a112293e9a10c83b54d13f4fee3dabcf02efd7125efcff5b0e4946c"
+      "bytes": 16221,
+      "sha256": "9a6f9c08484e60608449853d10f94c11d5073db38e3124b9644c7a7a119f6446"
     },
     {
       "path": "src/camera/LiveCameraView.test.jsx",
-      "bytes": 11848,
-      "sha256": "5cdae5736d2fe067c1f36270a17c9ba8262d80d425824e78d89441459abcebe9"
+      "bytes": 12052,
+      "sha256": "9f00d4a6971f846dd94c097b6667de0a3baa0281ea9d2ee3a8d65764abd6c1ba"
     },
     {
       "path": "src/camera/SynchronizedCameraView.jsx",
-      "bytes": 16593,
-      "sha256": "86570fc3a36783036afcd0886c7980f5548127a05ee3bd6e2aac903badeb0425"
+      "bytes": 16812,
+      "sha256": "631db9fcfbe523ce098c1756990ee4456e81dee4d93156bff6f2a28788bb8bfc"
     },
     {
       "path": "src/camera/SynchronizedCameraView.test.jsx",
-      "bytes": 24332,
-      "sha256": "c1e21b3e47eba73f3b77b471db228d1ab93b172b9539129272117b519fc8b586"
+      "bytes": 24696,
+      "sha256": "7e303cbb28fe76e2db14efdf5f6d7f690c7fa074ad6f919a541f2f2141fa77aa"
     },
     {
       "path": "src/camera/testing/evidenceFixtures.js",
-      "bytes": 1494,
-      "sha256": "bb579c6cf1706173fd28ce3e3c2e0696ff9248205a9d498626dca0205fe7138c"
+      "bytes": 1523,
+      "sha256": "614eb0c626f10c687b6214ac7f77402e86454c3f422b5aee3402807665d33a9a"
     },
     {
       "path": "src/camera/testing/fixtures.js",
-      "bytes": 1250,
-      "sha256": "d840638d1c692782cba5ff244f3ed7c3bf3eaf4aa1442d71da98ed0aaac7138c"
+      "bytes": 1264,
+      "sha256": "3ddc61567e13d274e41f1b5f0c9da8580a09e522268e3907c8d7336b1d2d4239"
     },
     {
       "path": "src/config/backendConfig.js",
-      "bytes": 2776,
-      "sha256": "e9773c4c40d9a1accf62ff16c1517a0e2b3076b0dd36f1c56d59554f75fc9f60"
+      "bytes": 2829,
+      "sha256": "8819f7e47c43934d191810b835d71db912361b565baba75a81f8607141e95775"
     },
     {
       "path": "src/config/backendConfig.test.js",
-      "bytes": 3216,
-      "sha256": "b7572ac871d8a271c51e1a7d9d254968f722ede3979834b901cbfd86a916c554"
+      "bytes": 3266,
+      "sha256": "40e85f171be6d7b6fe635d22176723aba2fd3c50c73eda861c6c920afdc55948"
     },
     {
       "path": "src/DashboardApp.jsx",
-      "bytes": 774,
-      "sha256": "6a8b79e4be23d68b1324c5ae08a7f4ac5dd41cf84f66b9c01cb60705d859d7ba"
+      "bytes": 789,
+      "sha256": "cf2e0c744f7c0643b2c92ec2f7d334f6f8b593128ba8882f9b237bf91c72540f"
     },
     {
       "path": "src/DashboardApp.test.jsx",
-      "bytes": 4628,
-      "sha256": "827bb7881937d6a8f0e7c6594b03fb80997c3545d7ce432119d18d5d6eec714e"
+      "bytes": 4722,
+      "sha256": "36780ae4c93d19ab38506ad21361f0f0c7e4b8e0ba4186bd9c0b813c8f1e4f81"
     },
     {
       "path": "src/dev/gpsSimulator.js",
-      "bytes": 5389,
-      "sha256": "01a7b75bf5ca56cd90f55c382224fd1973688bd9fd9cefc3d23d63507ca75e23"
+      "bytes": 5532,
+      "sha256": "1d7a9e3a65f74d9b5809c084517cd2e86741567651760d14df4ec7d1673db7a5"
     },
     {
       "path": "src/dev/gpsSimulator.test.js",
-      "bytes": 963,
-      "sha256": "7a96d52788bf681fb9acb17fa62550f96b9f6ca9e54faeb0c1c16efe762f3f79"
+      "bytes": 990,
+      "sha256": "14cc2b1a61a6a4dc221f3b861deb0048095209b4811783024f038bb1434d05cc"
     },
     {
       "path": "src/DeviceHealthPanel.jsx",
-      "bytes": 3254,
-      "sha256": "b722fd4d7101fbec5ead46bc1513f5bf1936cedc86994919800923a61c620557"
+      "bytes": 3311,
+      "sha256": "64ffa6da24a0ec48a84425808e15a6ed376354872539938a9ca4f7608cd8c685"
     },
     {
       "path": "src/DeviceHealthPanel.test.jsx",
-      "bytes": 1889,
-      "sha256": "9f394c2596462c623efcea67b3278ce52887eae0d9ce29403d9bb6742075e2a6"
+      "bytes": 1916,
+      "sha256": "65a5bc5535b04a2a033631c4436b7b1db007750565674dd44123e031fb3c86ca"
+    },
+    {
+      "path": "src/environment/CabinEnvironment.jsx",
+      "bytes": 6742,
+      "sha256": "16b6c4c7616577a4bb6e9a7cf0066aec7b8151f8bc25f21f5b7bb155cde2eb68"
+    },
+    {
+      "path": "src/environment/CabinEnvironment.test.jsx",
+      "bytes": 2518,
+      "sha256": "c5f156cc837edfd9d66eb7689b1038ac1626bd1bbb5ebae11d315ea4bc74cc59"
+    },
+    {
+      "path": "src/environment/environmentService.js",
+      "bytes": 3317,
+      "sha256": "2594028aa1813db5b9c96d88130072b2ce9d9f5f2a193deecbab0b8aa8e592da"
+    },
+    {
+      "path": "src/environment/environmentService.test.js",
+      "bytes": 2887,
+      "sha256": "05a79fbb9ff8056a22ccfab88f1827e05e1330bf5db4b7d77c57c41813f5c4be"
     },
     {
       "path": "src/gpsLatency.js",
-      "bytes": 630,
-      "sha256": "d0a81eb44b9936a65de9ce9d62d480cece649a80c4c44ed1ee3b9109260ba3d2"
+      "bytes": 640,
+      "sha256": "0e53a5e3b3101528aad6b67b953b7e51cb7091eb396262a5c9d0d489b1cfa651"
     },
     {
       "path": "src/gpsLatency.test.js",
-      "bytes": 801,
-      "sha256": "3e20eb684b23aafa68486e72ec271ccfeb0020211295eb829a7661c0f4273124"
+      "bytes": 817,
+      "sha256": "d6bbd73034eed1090d2083e35264ebf2f1e0d8602466d074f8aee206245e2789"
     },
     {
       "path": "src/gpsMotion.js",
-      "bytes": 1085,
-      "sha256": "6455fb9045cbb8b62fc01bfd5f3ae67d52091f8dbdb0a4b7db12bafaf752c2f9"
+      "bytes": 1108,
+      "sha256": "4ca55ec1a68d205a9729dbd5b356065d78732e1b6222d58a8969c184c406fd11"
     },
     {
       "path": "src/gpsMotion.test.js",
-      "bytes": 1890,
-      "sha256": "748f8155625992229d72e94b86cfa3da313f6dfabeeba686e91570e35f98088a"
+      "bytes": 1921,
+      "sha256": "50cb50b87bc41ef56435d3b0b384c0b87f893c2c519123619b5e68f991cd4c75"
     },
     {
       "path": "src/index.css",
-      "bytes": 15465,
-      "sha256": "e49f5cf466397752f54241ff357730f9f7ce48365be298aa2da33ffc38b8e81f"
+      "bytes": 16223,
+      "sha256": "d8639c10bb69a8e663e9b62a4891d1ab64fd053529e5a7f91a952d7496b4debc"
     },
     {
       "path": "src/index.js",
-      "bytes": 346,
-      "sha256": "bbd4226ced9a8493fa0c910e40b5fffdea03b2ca1c3a163877da0de08c82730e"
+      "bytes": 361,
+      "sha256": "4eb4f344e730baabec0c4207cd0a1a90e8a0da020f2193dd66b86e69734228b7"
     },
     {
       "path": "src/LoadablePanel.jsx",
-      "bytes": 1666,
-      "sha256": "f9f088d7571b12644a1ca561524c2f0f483aafdb63172bb26a7c759831c00db1"
+      "bytes": 1709,
+      "sha256": "a35db2aeaec01a9c59db0d35d1965a019426976be90bfd93a5c021ad40537b31"
     },
     {
       "path": "src/LoadablePanel.test.jsx",
-      "bytes": 2157,
-      "sha256": "e37161fa62f99ebc660c2644e32db8e6d337f51eb4eed5e3cc019eacb5b89f11"
+      "bytes": 2198,
+      "sha256": "b6d34e26bf4fb4fbdbf5db6069714803f2295306afd0e6d13e548aca15cbe2fc"
     },
     {
       "path": "src/logo.svg",
@@ -589,48 +609,48 @@
     },
     {
       "path": "src/main.jsx",
-      "bytes": 326,
-      "sha256": "f33ab5a615ebf25740beea5ab98f8c1ad5bc620c51471892d48622c26792f169"
+      "bytes": 339,
+      "sha256": "209a532f06ba8bc04bc5a2e34b3756099e69c87a03073b4ee1ada7077591c3fe"
     },
     {
       "path": "src/nonBlockingFonts.js",
-      "bytes": 657,
-      "sha256": "5e661bd2777147d53fb7eaf7dcc728d86a0c7e3e805233da2511186aa587d7a0"
+      "bytes": 671,
+      "sha256": "221e14fa0d27e61f493eba7d442fff8ed7182dcc70c2c551629a6f926ed67337"
     },
     {
       "path": "src/nonBlockingFonts.test.js",
-      "bytes": 818,
-      "sha256": "11a3ba200d53511d7b4af87ba6908fd2d381027521c73c00a153594257c3532f"
+      "bytes": 837,
+      "sha256": "a2e3646ef63c05f59abffe61446f926d0c27f20ce2bd77c7e3e9181c29a950d5"
     },
     {
       "path": "src/records/gpsHistory.js",
-      "bytes": 15465,
-      "sha256": "dd57bfc3b3b99df30779d81aee77ad71dd6b49ac70100f146f50e6279b4fc9a9"
+      "bytes": 15861,
+      "sha256": "b5739b48be0bad62c1baebac3ea7822058e2005995ac1cd34555ab267e7abd93"
     },
     {
       "path": "src/records/gpsHistory.test.js",
-      "bytes": 12666,
-      "sha256": "245be7d342f0934473a5fd680ddfa0019d8e7e546b0daea7f5186cc46bb13802"
+      "bytes": 12954,
+      "sha256": "746e31cbcc2853206ec9ccba2fd59c2c8a647afc01c17d64575d364dc696416e"
     },
     {
       "path": "src/records/GpsHistoryExplorer.jsx",
-      "bytes": 39846,
-      "sha256": "306bd0c4459e4b3283944f9f7bb47970c932b000cb0ed4f927b2985db7c2c49c"
+      "bytes": 40441,
+      "sha256": "00ee989873583e95159fd3941f23c0a2a797d106c2297280762e7000f3fa5878"
     },
     {
       "path": "src/records/GpsHistoryExplorer.test.jsx",
-      "bytes": 29719,
-      "sha256": "a65963576a1838429f272dab1e68cece4fb8998a831829887fdf61e87d221576"
+      "bytes": 30267,
+      "sha256": "f6eccc695e65a6758163f680b70bd3f303e98be206b422da7ebc2739ef3786a9"
     },
     {
       "path": "src/reportWebVitals.js",
-      "bytes": 362,
-      "sha256": "714851669856152806c289f9aac6240b414bbac50c60ee4f7e6247f31eac0c1c"
+      "bytes": 375,
+      "sha256": "5efbb84cbed52b82cab1165c816c92390b0a5d752e490ca564172a14e3a84a6d"
     },
     {
       "path": "src/services/busManagement.js",
-      "bytes": 2102,
-      "sha256": "354be84ba4a464df79abd5c040a2e0373b5a4282d54eb7330f72229ab04e4287"
+      "bytes": 2178,
+      "sha256": "a937202604e553586231f8f856cc91b71c6a838a87744cc3e1df94ce66f2bb50"
     },
     {
       "path": "src/services/busManagement.test.js",
@@ -639,173 +659,173 @@
     },
     {
       "path": "src/services/tomtom.js",
-      "bytes": 1321,
-      "sha256": "f921e2dec0d7efc72560e75fd3e876f43a2be69121f738005d3a0cd0d30e38a3"
+      "bytes": 1359,
+      "sha256": "0a439dccdde1d9c0c689fb8a97c7a98b7658bba2bd5b38dec157ce0052f51c33"
     },
     {
       "path": "src/settings/DevicePresence.jsx",
-      "bytes": 2698,
-      "sha256": "7e3825a8cababb9b87107ef7f2cdabfcf3748e19cc7fb6b5f485c95320287f5d"
+      "bytes": 2735,
+      "sha256": "7e02fd750b1d05763999c4a307e155b47aa939bac6c0b4ead0d8a55b2dec343e"
     },
     {
       "path": "src/settings/DevicePresence.test.jsx",
-      "bytes": 5488,
-      "sha256": "425b1a08d6ed20aec3530918f5c2f3792f7b17f3b992235de8109ec6d52b569d"
+      "bytes": 5564,
+      "sha256": "a3445a23a1919bd8c8669acbbdb66cbdec1b8f880ab8e5eaa1a4697006631a15"
     },
     {
       "path": "src/settings/devicePresenceService.js",
-      "bytes": 3667,
-      "sha256": "a4c61b35c9a693e58292555ca552264a19f68e281342e187b1cec7700f97ca82"
+      "bytes": 3722,
+      "sha256": "8dd8a23808dce6f183feaf6c74165a798f8c16d454d0d7463a8d4bb76a8e1c76"
     },
     {
       "path": "src/settings/DeviceSetup.jsx",
-      "bytes": 13148,
-      "sha256": "22d8344e5d4236027d8315a2c0cbb930a8574af06cc73cc7b984ee1d4c55e28f"
+      "bytes": 13278,
+      "sha256": "c25837f1daa0483bb0586960a79feefeb806ee52e37f87afeeba6cb629ff91c6"
     },
     {
       "path": "src/settings/DeviceSetup.test.jsx",
-      "bytes": 9187,
-      "sha256": "aef3ec35a89f5f806910334442199ad7e448ea7d09f319e8037814590e2a1dd3"
+      "bytes": 9330,
+      "sha256": "7c8f5cbf497ed8489bfd01392d7471849e993434f2200c67a63f2592b7f8c531"
     },
     {
       "path": "src/settings/deviceSetupModel.js",
-      "bytes": 2825,
-      "sha256": "79e3424da02f21e8baed30d1222a23b23fd8912846686384840e9715b8ef9474"
+      "bytes": 2868,
+      "sha256": "ec475268ef0b99ecbe50abd29052eb7805e236282c9aeb8115880e480bd71874"
     },
     {
       "path": "src/settings/deviceSetupModel.test.js",
-      "bytes": 3096,
-      "sha256": "5e8582527eda783d5c11cd964ac950abefcfa4294e555a3418370fed5225ecaa"
+      "bytes": 3140,
+      "sha256": "dec5f806ec44105a2767681202a2ea18fda6e1434b38c1cd65cccbed21d0b67d"
     },
     {
       "path": "src/settings/LaptopWifiAccess.jsx",
-      "bytes": 2906,
-      "sha256": "bbd5eb904a022556cb34cf6c25ee6751909b788a5205deee5a12fd80ace86d8b"
+      "bytes": 2935,
+      "sha256": "fe1d850c7fcf920cfeb1993ebd6f63b814f062dfd9a0342242e83875d159152f"
     },
     {
       "path": "src/settings/LaptopWifiAccess.test.jsx",
-      "bytes": 1545,
-      "sha256": "3502b48048a4ef672fe9a47327ca0e702acfc3bbf17643c4b662198f789d30b9"
+      "bytes": 1571,
+      "sha256": "de34db78a80cd1305ba519ae924d13c5b406d55e3971475d75b7c74fc02a504d"
     },
     {
       "path": "src/settings/LocalNetworkRecovery.jsx",
-      "bytes": 2558,
-      "sha256": "e61e9eae7103225078d192d575efc8fbfcbb8e432ee888afb907fc5423a9ed78"
+      "bytes": 2597,
+      "sha256": "2f51f3025a2b4a648d3137ccb078a97e944a052949255eb2d543d9ab6c9a2e7c"
     },
     {
       "path": "src/settings/LocalNetworkRecovery.test.jsx",
-      "bytes": 2239,
-      "sha256": "9b55a8912e5443c1bf4b0fcfff7c86e7092d977f32ecf7fa6d511754820a68b5"
+      "bytes": 2271,
+      "sha256": "2ac9cc423519e6f95eda562c71f796da4889f7448d9d266bbbfc8a4e1b4d3579"
     },
     {
       "path": "src/settings/RemoteWifiPanel.jsx",
-      "bytes": 13677,
-      "sha256": "5700673f45f3384c1afbd2f1fcb4c09c10f0938c5a88bcc2a5316379de83dbe0"
+      "bytes": 13808,
+      "sha256": "7d2efca0abc1c76c077c5e78a522a2e0fddc4c48b947a50f508d5cb2d877cff1"
     },
     {
       "path": "src/settings/RemoteWifiPanel.test.jsx",
-      "bytes": 8287,
-      "sha256": "100754637e0714a83d3d69b404356a3019aaf03873a115cc364402ea221e6796"
+      "bytes": 8383,
+      "sha256": "372dbced044755e6f1d90c68c49eb5da488f2cedcd49449fed28e7f0d791548d"
     },
     {
       "path": "src/settings/remoteWifiService.js",
-      "bytes": 10681,
-      "sha256": "0192f474a38aa35a767f6c0a2be31e36fc7b9a19c8c8f26ae3ad9866513896a9"
+      "bytes": 10813,
+      "sha256": "7426a6fd578eedf6f318098af01f62599b94b42b79765b4d66e5fafe1ebe997d"
     },
     {
       "path": "src/settings/remoteWifiService.test.js",
-      "bytes": 7946,
-      "sha256": "80c0123d8d93bf7324f6208ac4f3edfead5460a5f6b89189e86c19b3714be57c"
+      "bytes": 8046,
+      "sha256": "9cd505fa6a054ab9cbd8fc13195d361ce471f3f3c5571dc54f97efbc1fd36554"
     },
     {
       "path": "src/settings/setupConnectionService.js",
-      "bytes": 2596,
-      "sha256": "cc0b0ce529aac64014c510c85c857fde1171f9c3eb465f1dd8a745ae83e17b85"
+      "bytes": 2652,
+      "sha256": "b8c11ad17b61b0d65ad336b8f8d173b89ba51fb2b8ed8470cfb859c01caa5c24"
     },
     {
       "path": "src/settings/setupConnectionService.test.js",
-      "bytes": 3481,
-      "sha256": "45b26238f9021f968ad5a62e21ebceca5505be11365bc53cc47f41f5fd9ca92d"
+      "bytes": 3538,
+      "sha256": "986b1b9940374c7a94e54b8d1418650f4ca64b53b4f838a17a06e530d98adb68"
     },
     {
       "path": "src/settings/WifiManagement.jsx",
-      "bytes": 15734,
-      "sha256": "81bdab93a975f50963e85fe4700a5df1ef4198bc7f3428bbb218d65ada2c2683"
+      "bytes": 15896,
+      "sha256": "57a740baf8a87878241a01521e58bfaacb6df1c5708136d07665e61b966897c5"
     },
     {
       "path": "src/settings/WifiManagement.test.jsx",
-      "bytes": 14571,
-      "sha256": "136c1baf66e1b07f5c6e2b2d71eb88b4d88f64aa28f5ddc20ec204293b544fbf"
+      "bytes": 14810,
+      "sha256": "1de3c773590aa9518407cdebd7ca9f939858082b9214e78958aea2e9170e3029"
     },
     {
       "path": "src/settings/wifiManagementModel.js",
-      "bytes": 4440,
-      "sha256": "6872a36f4e0c3a7d29c3d36530ee0c4a153c777ad4face60ea2254a5f7a9c1e8"
+      "bytes": 4517,
+      "sha256": "6afd3b92f582b4c184e147e082b7d3d7a201eb7a9e4c0d58311efe718d83fa2c"
     },
     {
       "path": "src/settings/wifiManagementModel.test.js",
-      "bytes": 4445,
-      "sha256": "dc1ac330446e36ba59ef2f02045e2db9f693953ac3586130db2f35a23b5eaa84"
+      "bytes": 4514,
+      "sha256": "1c7d7a694d5ded35b405bd74d0a70fd83d46344cb0606693124f9ec8fd4ea00a"
     },
     {
       "path": "src/settings/wifiStatusService.js",
-      "bytes": 3515,
-      "sha256": "7713e7615ca8e83d1d2e86816b1d123189dae04afcb021d58f74aedc7e0740f3"
+      "bytes": 3587,
+      "sha256": "b827240bce7fc464feead85ae672b18d052008ee6008372dff5e029179b4230d"
     },
     {
       "path": "src/settings/wifiStatusService.test.js",
-      "bytes": 5205,
-      "sha256": "9286ac0487d6a7b736f927dafff38102f5f771ceca81a4d12b08dbc84d5ec115"
+      "bytes": 5302,
+      "sha256": "917fc604bf0d60607c130b01fe7fbc5a899a4b43d0036d74e2508c60fcb8d72a"
     },
     {
       "path": "src/setupTests.js",
-      "bytes": 241,
-      "sha256": "22583759d0045fdf8d62c9db0aacba9fd8bddde79c671aa08c97dcfd4e930cc6"
+      "bytes": 246,
+      "sha256": "c630b70e0f17b0fddf547079fd2ec64e6d677252588037f873f1008f307f49b9"
     },
     {
       "path": "src/supabase.js",
-      "bytes": 688,
-      "sha256": "9df296f0a6b7e9b592db3fe63ebfe5048adbacd63bab72fb9245ffe918b0dfa5"
+      "bytes": 707,
+      "sha256": "d018ca89a8ad274de6bcafd59e5523a29b9c64bc5d9044ee47f1dd99218ee2f1"
     },
     {
       "path": "src/useLiveBuses.test.js",
-      "bytes": 2831,
-      "sha256": "39a9738202091af3073692c1386e90ca83c638ff609b86072aec97b3be94dc50"
+      "bytes": 2889,
+      "sha256": "8e92470d9056d6a16f2b01b23ceffb1e25be32c409dc8f0adbaecb961146a8b7"
     },
     {
       "path": "src/useLiveGps.test.js",
-      "bytes": 21229,
-      "sha256": "8560f773c8808f2e5418c7f9651676f34a4fdaad30a4ec29b999274ae2bd3e66"
+      "bytes": 21588,
+      "sha256": "be7f18af4aced8c4b0143ee274a60d99dd7c634003e57e2c644090c253499577"
     },
     {
       "path": "src/utils/csvFormat.js",
-      "bytes": 918,
-      "sha256": "4ea2def86eff901a34826fd46daf9071f59bf2d38557a073e1fc3c7ce8c8853c"
+      "bytes": 935,
+      "sha256": "e562f01422cb8678f4f7df060ad782cd9d7bdffdd0c2812ae08352cec54f47de"
     },
     {
       "path": "src/utils/csvFormat.test.js",
-      "bytes": 741,
-      "sha256": "af85b9b3d8a1a18c89452180c03a893360cf90950503340cf790fe1bc7c314dd"
+      "bytes": 754,
+      "sha256": "1fac84d835b9dcb60d1df0597af4223ea73ef4f22096a7b289d69a9b0403eeed"
     },
     {
       "path": "src/VehicleConditionPage.css",
-      "bytes": 11007,
-      "sha256": "7e42431294850f361c4342385b9ab4e5ad971c1dcfe193375143290453952249"
+      "bytes": 11151,
+      "sha256": "42553eaa98c24c1b743001cfd4e9ab50cf3039842110c0860a7d9815592c374a"
     },
     {
       "path": "tailwind.config.cjs",
-      "bytes": 151,
-      "sha256": "9a68dac46ef4c5b0fca26b1ed21b30a7f22de6ff33fc50c1efc1c7bae5f3a1d0"
+      "bytes": 158,
+      "sha256": "20d2e7cdba98dfb2e66d923f2681aa144b1874fc673a929c927bfc549d331550"
     },
     {
       "path": "vercel.json",
-      "bytes": 2121,
-      "sha256": "b975dcf83878e478dfd2ac1e8c74ef67dc103a28f18213945d3f08503765270b"
+      "bytes": 2212,
+      "sha256": "536a16a7333a28122463bccefd69b2acecd84abe843e9a80427e9197a1e753e3"
     },
     {
       "path": "vite.config.mjs",
-      "bytes": 3027,
-      "sha256": "1bb2a379e265416a4e3869097a7aed51555b7c750d27905da7a0652b4a3fb9d2"
+      "bytes": 3091,
+      "sha256": "98d343ad9788869ada30504930dc227093b592c6e1396944db5d3f8b23e088b3"
     }
   ]
 }
